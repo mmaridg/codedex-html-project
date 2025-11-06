@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Brigadeiro</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jaldi:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="head-decoration"></div>
+    
+    <header>
+      <img id="title" src="assets/title_brigadeiro.png" id="header-img" alt="brigadeiro" height="30px">
+      <nav>
+        <a href="#menu">Menu</a> 
+        <a href="#order-form">Order Form</a>
+      </nav>
+      <h1>Brigadeiro: The Flavor of Childhood in Every Spoonful</h1>
+    </header>
+
+    <main>
+      <section class="intro">
+          <span id="img-intro"><img src="assets/outdoor.png" id="outdoor" alt="brigadeiro"></span>
+        <article>
+          <span id="img-text"><b>Brigadeiro</b> was born in a home kitchen, with that <b>family recipe</b> that never fails. You know that brigadeiro you can't resist, the one you eat straight from the pan?<b> That is exactly our mission: to make the best homemade brigadeiro you have ever tasted</b>.</span>
+        </article>
+      </section>
+      <br><hr>
+      <section id="menu">
+        <h2>Menu</h2>
+
+        <article class="menu-brigadeiro">
+          <span><img src="assets/brigadeiro.png" alt="Brigadeiro Gourmet Clássico"></span>
+          <span>
+            <h3>Brigadeiro Gourmet Clássico</h3>
+            <p>The undisputed favorite, made with 50% noble cocoa and coated with Belgian sprinkles for an unparalleled flavor and texture.</p>
+            <p class="price"><i>R$ 4,50</i></p>
+          </span>
+        </article>
+
+        <article class="menu-cajuzinho">
+          <span><img src="assets/cajuzinho.png" alt="Cajuzinho Crocante"></span>
+          <span>
+            <h3>Cajuzinho Crocante</h3>
+            <p>Soft, intense dough made from toasted peanuts, finished with a touch of sugar and granulated peanuts for the perfect contrast.</p>
+            <p class="price"><i>R$ 4,00</i></p>
+          </span>
+        </article>
+
+        <article class="menu-beijinho">
+          <span><img src="assets/beijinho.png" alt="Beijinho Cremoso"></span>
+          <span>
+            <h3>Beijinho Cremoso</h3>
+            <p>Crafted with condensed milk, fresh grated coconut, and a smooth hint of coconut milk. Simply irresistible.</p>
+            <p class="price"><i>R$ 5,00</i></p>
+          </span>
+        </article>
+      </section>
+
+      <br><hr>
+      <section class="order-form">
+        <h2>Place Your Order</h2>
+
+        <form id="order">
+          <label id="doce-brigadeiro"><b>Brigadeiro Gourmet Clássico</b> <input id="doce-brigadeiro" type="number" min="0" max="20" placeholder="0">
+            <br>
+            <label for="doce-brigadeiro-option"> Base: <br>
+              <input type="radio" name="doce-brigadeiro-option"> National Milk Chocolate (40% Cocoa)<br>
+              <input type="radio" name="doce-brigadeiro-option"> Dark Belgian Chocolate (54% Cocoa)<br>
+              <input type="radio" name="doce-brigadeiro-option"> Alkalized Cocoa + Vegetable Milk Base (Vegan)<br>
+           </label>
+          </label>
+          <br>
+          <label id="doce-cajuzinho"><b>Cajuzinho Crocante</b> <input id="doce-cajuzinho" type="number" min="0" max="20" placeholder="0">
+            <br>
+            <label for="doce-cajuzinho-option"> Base: <br>
+              <input type="radio" name="doce-cajuzinho-option"> Homemade Peanut Paste + Cocoa Powder<br>
+              <input type="radio" name="doce-cajuzinho-option"> Cashew Butter Paste + Milk Chocolate<br>
+              <input type="radio" name="doce-cajuzinho-option"> Whole Peanut Butter + Date Paste (Refined Sugar-Free)<br>
+            </label>
+          </label>
+          <br>
+          <label id="doce-beijinho"><b>Beijinho Cremoso</b> <input id="doce-beijinho" type="number" min="0" max="20" placeholder="0">
+            <br>
+            <label for="doce-beijinho-option"> Base: <br>
+              <input type="radio" name="doce-beijinho-option"> Full-Fat Condensed Milk + Desiccated Coconut<br>
+              <input type="radio" name="doce-beijinho-option"> Lactose-Free Condensed Milk + Fresh Coconut<br>
+              <input type="radio" name="doce-beijinho-option"> Creamy Coconut Milk + Coconut Sugar (Vegan)<br>
+            </label>
+          </label>
+          <br>
+          <textarea id="observations" rows="7" cols="42" placeholder="Observations" style="resize: none;"> </textarea>
+          <br><br>
+          <input type="submit" value="Go To Checkout">
+        </form>
+
+      </section>
+    <div class="foot-decoration"></div>
+    </main>
+   
+    <footer>
+      <br><hr>
+      <p>Made with love by <b>@mmari</b> <3</p>
+    </footer>
+  </body>
+ 
+</html>

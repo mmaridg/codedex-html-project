@@ -1,0 +1,162 @@
+body {
+  background-color: #F2ECE9;
+  color: #400601;
+  padding: 40px;
+  width: 1000px;
+  margin: auto;
+  font-family: "Jaldi", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+};
+
+h3 {
+  font-size: 30px;
+}
+
+h2 {
+  font-size: 30px;
+  border: #E5DCD7 3px solid;
+  background-color: #F2ECE9;
+  border-radius: 5px;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+  width: fit-content;
+  margin: auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  padding: 2px 30px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+hr {
+  border: none;
+  background-color: #E5DCD7;
+  height: 3px;
+  border-radius: 5px;
+}
+
+img {
+  border: #E5DCD7 3px solid;
+  border-radius: 5px;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);  
+}
+
+body .head-decoration {
+  width: 100%;
+  height: 30px;
+  background-color: #761B3C;
+  margin-bottom: 30px;
+  border: #E5DCD7 3px solid;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+}
+
+body .foot-decoration {
+  width: 100%;
+  height: 30px;
+  background-color: #761B3C;
+  margin-top: 30px;
+  border: #E5DCD7 3px solid;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+  border-bottom-left-radius: 7px;
+  border-bottom-right-radius: 7px;
+}
+
+header {
+  margin: auto;
+  text-align: center;
+  gap: 30px;
+}
+
+header #title {
+    width: 200px;
+    height: 42.37px;
+    padding: 10px;
+    border: none;
+    box-shadow: none;
+  }
+
+header a{
+  text-decoration: none;
+  color: inherit;
+  background-color: #F2ECE9;
+  border: #E5DCD7 3px solid;
+  border-radius: 5px;
+  padding: 4px;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+  width: 100px;
+  display: inline-block;
+}
+
+header a:hover {
+  color: #761B3C;
+  cursor: pointer;
+}
+
+main h2 {
+  text-align: center;
+}
+main .intro {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  width: fit-content;
+}
+
+main .menu-brigadeiro {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  width: fit-content;
+}
+
+main .menu-cajuzinho {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  width: fit-content;
+}
+
+main .menu-beijinho {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  width: fit-content;
+}
+
+main .order-form {
+  background-image: url("assets/fundo.png");
+  background-repeat: no-repeat; 
+  background-size: cover;      
+  background-position: center;
+}
+
+form {
+  width: 400px;
+  margin: auto;
+  border: #E5DCD7 3px solid;
+  background-color: #F2ECE9;
+  border-radius: 5px;
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+  padding: 20px 30px;
+
+}
+
+footer {
+  text-align: center;
+}
+
+footer b:hover {
+  color: #761B3C;
+  cursor: pointer;
+  align-items: center;
+}
+
+
+
+
+
+
