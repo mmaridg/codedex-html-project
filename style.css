@@ -145,6 +145,25 @@ form {
 
 }
 
+form textarea, input[type="number"], input[type="submit"] {
+    border: #E5DCD7 3px solid;
+}
+
+form input[type="submit"] {
+    background-color: #E5DCD7;
+    color: #400601;
+    font-family: "Jaldi", sans-serif;
+    font-weight: 700;
+    border-radius: 5px;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+}
+
+form input[type="submit"]:hover {
+    background-color: #761B3C;
+    color: #E5DCD7;
+    cursor: pointer;
+}
+
 footer {
   text-align: center;
 }
